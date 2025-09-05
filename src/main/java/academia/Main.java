@@ -1,26 +1,25 @@
-package academia;
+package com.academia.model;
 
-public class Main {
-    public static void main(String[] args) {
-        System.out.println("🏋️  Academia Fitness - Sistema Iniciado!");
-        System.out.println("Desenvolvido por: RodrigoDavi94");
-    }
-    package academia;
-
-public class Aluno {
+public class Membro {
+    private int id;
     private String nome;
-    private int idade;
-    private String plano;
+    private String email;
+    private Plano plano;
     
-    public Aluno(String nome, int idade, String plano) {
+    public Membro(int id, String nome, String email, Plano plano) {
+        this.id = id;
         this.nome = nome;
-        this.idade = idade;
+        this.email = email;
         this.plano = plano;
     }
     
+    public int getId() { return id; }
+    public String getNome() { return nome; }
+    public String getEmail() { return email; }
+    public Plano getPlano() { return plano; }
+    
     @Override
     public String toString() {
-        return "Aluno: " + nome + " (" + idade + " anos) - Plano: " + plano;
+        return "Membro [id=" + id + ", nome=" + nome + ", email=" + email + ", plano=" + plano.getNome() + "]";
     }
-}
 }
